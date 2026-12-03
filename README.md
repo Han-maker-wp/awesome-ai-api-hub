@@ -120,6 +120,7 @@ print(resp.choices[0].message.content)
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ 模型，2023 年运营至今，支持对公发票 | `聚合` |
 | [API2D](https://api2d.com/) | 老牌中转，稳定性经过时间检验 | `聚合` |
 | [CloseAI](https://www.closeai-asia.com/) | 亚洲节点，企业向服务 | `聚合` |
+| [Brocoding](https://brocod.ing/) | Claude / GPT / Gemini / DeepSeek 按量计费，价格表公开，支持支付宝 / 微信 / USDT | `聚合` |
 
 ## 🏢 官方直连 · 国内大模型厂商
 
