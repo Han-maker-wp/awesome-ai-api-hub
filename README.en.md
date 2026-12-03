@@ -4,7 +4,7 @@
 
 **One key. Every model.**
 
-**102** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
+**103** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
 
 Pay with Alipay/WeChat, no foreign card, no network gymnastics — call GPT, Claude, Gemini, DeepSeek and every major Chinese LLM from one endpoint
 
@@ -120,6 +120,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ models, running since 2023, corporate invoicing | `Aggregator` |
 | [API2D](https://api2d.com/) | Veteran relay, stability proven over time | `Aggregator` |
 | [CloseAI](https://www.closeai-asia.com/) | Asian nodes, enterprise-oriented | `Aggregator` |
+| [WuyouAI](https://www.wuyouai.online/) | Sub2API-based aggregator relay, multiple Claude/Codex groups, public rates & live monitoring | `Relay` |
 
 ## 🏢 Official · Chinese Vendors
 
@@ -187,6 +188,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [**PriceAI**](https://priceai.cc/) ⭐ | Price radar for cheap subscriptions and relay APIs | `Compare` |
 | [**OpenPrice**](https://www.openprice.cc/card-products) ⭐ | Aggregates 280+ vendors, lowest price and stock counts | `Compare` |
 | [**Aibijia**](https://aibijia.org/) ⭐ | One-click subscription comparison | `Compare` |
+| [**GPTGo**](https://gptgo.cc/) | Open-source relay price comparison & monitoring; 2,900+ stations with hourly refresh, plus a 128K needle self-test | `Compare` |
 | [**CardNav**](https://cardnav.xyz/) ⭐ | Directory for buying LLM accounts | `Directory` |
 | [AI Coding Welfare Directory](https://github.com/panxunying/ai-coding-welfare) | Free-tier relay stations for Claude Code / Codex, quotas refreshed every 6 hours, ships a one-click setup script ⚠️ Contains referral links — judge for yourself | `Welfare` |
 | [AI Subscription Directory](https://cheap-ai.uk/) | Discover GPT / Claude / Gemini / Grok in one place | `Directory` |
@@ -342,6 +344,7 @@ python tools/gen_site.py      # regenerate the navigator page
 
 | Date | Change |
 | :--- | :--- |
+| 2026-12-03 | Added **GPTGo** (open-source relay price comparison & monitoring; 2,900+ stations, hourly refresh) under directories. **103** entries total |
 | 2026-10-16 | Full re-check of all **102 links**: **98 reachable directly**; 2 (爱机场 / 火箭旺) block headless requests but were confirmed live in a browser; 2 confirmed dead (梦幻API / FlyBit) kept and flagged. `tools/check_links.py` upgraded: `--proxy` support, automatic retry, and an anti-bot allowlist to eliminate flaky false negatives |
 | 2026-10-16 | Added **基元律动 TokenRhythm** and **数眼智能 DataEyesAI** aggregators; **sub2api** (subscription-to-API gateway) under self-hosted; **AI Coding Welfare Directory** under directories; removed the dead Lucis API; added a curator's daily-driver note (Niko / WaW). **102** entries total |
 | 2026-10-16 | Added **📊 Airport Reviews · Exit-Scam Watch · Blogs** category (13 review sites / scam lists / channels); **99** entries / 11 categories total |
