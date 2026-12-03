@@ -120,6 +120,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ models, running since 2023, corporate invoicing | `Aggregator` |
 | [API2D](https://api2d.com/) | Veteran relay, stability proven over time | `Aggregator` |
 | [CloseAI](https://www.closeai-asia.com/) | Asian nodes, enterprise-oriented | `Aggregator` |
+| [WuyouAI](https://www.wuyouai.online/) | Sub2API-based aggregator relay, multiple Claude/Codex groups, public rates & live monitoring | `Relay` |
 
 ## 🏢 Official · Chinese Vendors
 
