@@ -4,7 +4,7 @@
 
 **One key. Every model.**
 
-**102** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
+**103** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
 
 Pay with Alipay/WeChat, no foreign card, no network gymnastics — call GPT, Claude, Gemini, DeepSeek and every major Chinese LLM from one endpoint
 
@@ -50,7 +50,7 @@ This repo organizes those entry points **into two top-level groups**, and marks 
 
 | Category | What's inside | Who it's for |
 | :--- | :--- | :--- |
-| [🔌 Relay Stations / Aggregators](#-relay-stations--aggregators) | 17, reachable from China, Alipay-friendly | Solo devs, small teams |
+| [🔌 Relay Stations / Aggregators](#-relay-stations--aggregators) | 18, reachable from China, Alipay-friendly | Solo devs, small teams |
 | [🏢 Official · Chinese Vendors](#-official--chinese-vendors) | 14 official consoles, free credits | Compliance, invoicing, stability |
 | [🌍 Official · Global Platforms](#-official--global-platforms) | 12, newest model coverage | Overseas network + foreign card |
 | [🔬 Detection · Verification](#-ai-api-detection--verification) | 7, test real model identity and dilution | **Verify before you pay** |
@@ -120,6 +120,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ models, running since 2023, corporate invoicing | `Aggregator` |
 | [API2D](https://api2d.com/) | Veteran relay, stability proven over time | `Aggregator` |
 | [CloseAI](https://www.closeai-asia.com/) | Asian nodes, enterprise-oriented | `Aggregator` |
+| [WorldRouter](https://worldrouter.ai/) | 60+ models, OpenAI/Claude compatible, 0% fee, Alipay/WeChat/USDT | `Aggregator` |
 
 ## 🏢 Official · Chinese Vendors
 
