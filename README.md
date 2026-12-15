@@ -120,6 +120,7 @@ print(resp.choices[0].message.content)
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ 模型，2023 年运营至今，支持对公发票 | `聚合` |
 | [API2D](https://api2d.com/) | 老牌中转，稳定性经过时间检验 | `聚合` |
 | [CloseAI](https://www.closeai-asia.com/) | 亚洲节点，企业向服务 | `聚合` |
+| [悦语YueYu](https://api.yueyu.blog) | 三协议（OpenAI/Anthropic/Gemini）多模型中转，智能路由一把密钥，CC Switch 一键导入 11 款 Agent，手机 Chatbox 可用，倍率透明按量计费，支付宝/微信 1 元起充 | `Relay` |
 
 ## 🏢 官方直连 · 国内大模型厂商
 
