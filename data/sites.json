@@ -134,7 +134,8 @@
             { "name": "LiteLLM", "url": "https://github.com/BerriAI/litellm", "tag": "Python · 61k★", "note": "100+ LLM 统一调用 + 代理网关，带成本追踪与负载均衡", "star": true },
             { "name": "uni-api", "url": "https://github.com/yym68686/uni-api", "tag": "Python", "note": "YAML 配置多后端，轻量好部署", "star": false },
             { "name": "gpt-load", "url": "https://github.com/tbphp/gpt-load", "tag": "Go · 7k★", "note": "多 Key / 多凭据轮询，含调度容错与用量统计", "star": false },
-            { "name": "Portkey Gateway", "url": "https://github.com/Portkey-AI/gateway", "tag": "TS · 13k★", "note": "生产级 AI 网关，1600+ 模型路由 + 50+ 护栏", "star": false }
+            { "name": "Portkey Gateway", "url": "https://github.com/Portkey-AI/gateway", "tag": "TS · 13k★", "note": "生产级 AI 网关，1600+ 模型路由 + 50+ 护栏", "star": false },
+            { "name": "ai-panel", "url": "https://github.com/ai-dashboad/ai-panel", "tag": "Go · 12★", "note": "开源自托管 AI API 网关，兼容 OpenAI 与 Anthropic", "star": false }
           ]
         }
       ]
