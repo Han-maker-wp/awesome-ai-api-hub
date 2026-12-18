@@ -219,6 +219,7 @@ print(resp.choices[0].message.content)
 | [uni-api](https://github.com/yym68686/uni-api) | YAML 配置多后端，轻量好部署 | `Python` |
 | [gpt-load](https://github.com/tbphp/gpt-load) | 多 Key / 多凭据轮询，含调度容错与用量统计 | `Go · 7k★` |
 | [Portkey Gateway](https://github.com/Portkey-AI/gateway) | 生产级 AI 网关，1600+ 模型路由 + 50+ 护栏 | `TS · 13k★` |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | 开源自托管 AI API 网关，兼容 OpenAI 与 Anthropic | `Go · 12★` |
 
 ---
 
