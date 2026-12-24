@@ -105,6 +105,7 @@ print(resp.choices[0].message.content)
 | :--- | :--- | :--- |
 | [**302.AI**](https://302.ai/) ⭐ | 按量付费，10 大类 API（LLM/图像/视频/音频/RAG）+ 开箱即用的在线 App | `聚合` |
 | [**AiHubMix**](https://aihubmix.com/) ⭐ | 720+ 模型，官方云路由 + 自动故障转移，多 SDK 即插即用 | `聚合` |
+| [**MartLLM**](https://martllm.com/) | 1462 个图像 / 视频 / 语音模型，多家卖家出价，按最低价调用 | `聚合` |
 | [**V-API (gpt.ge)**](https://gpt.ge/) ⭐ | 650+ 模型，原生兼容 Chat / Responses / Claude / Gemini 四种协议，运营 3 年+ | `聚合` |
 | [**基元律动 TokenRhythm**](https://tokenrhythm.ai/) ⭐ | 对标 OpenRouter 的国产聚合平台，一个 Key 调全量模型，主打 Agent 原生智能路由 | `聚合` |
 | [**数眼智能 DataEyesAI**](https://www.shuyanai.com/) ⭐ | 企业级模型云服务，新用户赠 5M Token，支持微信 / 支付宝，带多团队密钥管理 | `聚合` |
