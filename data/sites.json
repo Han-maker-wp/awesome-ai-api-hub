@@ -19,6 +19,7 @@
           "items": [
             { "name": "302.AI", "url": "https://302.ai/", "tag": "聚合", "note": "按量付费，10 大类 API + 开箱即用的在线 App", "star": true },
             { "name": "AiHubMix", "url": "https://aihubmix.com/", "tag": "聚合", "note": "720+ 模型，官方云路由 + 自动故障转移", "star": true },
+            { "name": "MartLLM", "url": "https://martllm.com/", "tag": "聚合", "note": "1462 个图像 / 视频 / 语音模型，多家卖家出价，按最低价调用", "star": false },
             { "name": "V-API (gpt.ge)", "url": "https://gpt.ge/", "tag": "聚合", "note": "650+ 模型，原生兼容 Chat / Responses / Claude / Gemini", "star": true },
             { "name": "基元律动 TokenRhythm", "url": "https://tokenrhythm.ai/", "tag": "聚合", "note": "对标 OpenRouter 的国产聚合，一个 Key 调全量模型，Agent 原生智能路由", "star": true },
             { "name": "数眼智能 DataEyesAI", "url": "https://www.shuyanai.com/", "tag": "聚合", "note": "企业级模型云，新用户赠 5M Token，微信 / 支付宝充值", "star": true },
