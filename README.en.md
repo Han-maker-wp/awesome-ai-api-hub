@@ -4,7 +4,7 @@
 
 **One key. Every model.**
 
-**102** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
+**103** curated entries in two top-level groups: **AI-related** (relay stations / aggregators / official endpoints / comparison directories / self-hosted gateways) and **Non-AI · General Infrastructure** (network proxies / airport reviews / network tools / accounts & SMS)
 
 Pay with Alipay/WeChat, no foreign card, no network gymnastics — call GPT, Claude, Gemini, DeepSeek and every major Chinese LLM from one endpoint
 
@@ -50,7 +50,7 @@ This repo organizes those entry points **into two top-level groups**, and marks 
 
 | Category | What's inside | Who it's for |
 | :--- | :--- | :--- |
-| [🔌 Relay Stations / Aggregators](#-relay-stations--aggregators) | 17, reachable from China, Alipay-friendly | Solo devs, small teams |
+| [🔌 Relay Stations / Aggregators](#-relay-stations--aggregators) | 18, reachable from China, Alipay-friendly | Solo devs, small teams |
 | [🏢 Official · Chinese Vendors](#-official--chinese-vendors) | 14 official consoles, free credits | Compliance, invoicing, stability |
 | [🌍 Official · Global Platforms](#-official--global-platforms) | 12, newest model coverage | Overseas network + foreign card |
 | [🔬 Detection · Verification](#-ai-api-detection--verification) | 7, test real model identity and dilution | **Verify before you pay** |
@@ -120,6 +120,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [OhMyGPT](https://www.ohmygpt.com/) | 240+ models, running since 2023, corporate invoicing | `Aggregator` |
 | [API2D](https://api2d.com/) | Veteran relay, stability proven over time | `Aggregator` |
 | [CloseAI](https://www.closeai-asia.com/) | Asian nodes, enterprise-oriented | `Aggregator` |
+| [鹿溪 Luxi](https://luxi.chunhui.icu/) | $6.6666 signup credit, 31 models | `Relay` |
 
 ## 🏢 Official · Chinese Vendors
 
@@ -342,6 +343,7 @@ python tools/gen_site.py      # regenerate the navigator page
 
 | Date | Change |
 | :--- | :--- |
+| 2026-12-25 | Added **鹿溪 Luxi** ($6.6666 signup credit, 31 models, OpenAI / Anthropic / Gemini compatible, no check-in); **103** sites in total |
 | 2026-10-16 | Full re-check of all **102 links**: **98 reachable directly**; 2 (爱机场 / 火箭旺) block headless requests but were confirmed live in a browser; 2 confirmed dead (梦幻API / FlyBit) kept and flagged. `tools/check_links.py` upgraded: `--proxy` support, automatic retry, and an anti-bot allowlist to eliminate flaky false negatives |
 | 2026-10-16 | Added **基元律动 TokenRhythm** and **数眼智能 DataEyesAI** aggregators; **sub2api** (subscription-to-API gateway) under self-hosted; **AI Coding Welfare Directory** under directories; removed the dead Lucis API; added a curator's daily-driver note (Niko / WaW). **102** entries total |
 | 2026-10-16 | Added **📊 Airport Reviews · Exit-Scam Watch · Blogs** category (13 review sites / scam lists / channels); **99** entries / 11 categories total |
