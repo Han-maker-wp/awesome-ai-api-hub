@@ -192,6 +192,7 @@ Tools like Claude Code, Codex, Cline, Cherry Studio and LobeChat all accept a **
 | [AI Subscription Directory](https://cheap-ai.uk/) | Discover GPT / Claude / Gemini / Grok in one place | `Directory` |
 | [AI-Bot](https://ai-bot.cn/) | The most complete Chinese AI tool directory | `Directory` |
 | [AIGC Directory](https://www.aigc.cn/) | Categorized generative-AI tools | `Directory` |
+| [Shuka Planet](https://shukaplanet.com/en/) | AI subscription price comparison separating warranty direct top-up from bare low-price listings, open JSON/CSV data, operator store disclosed | `Compare` |
 | [WayToAGI](https://www.waytoagi.com/) | Large AGI learning community | `Knowledge` |
 
 ## 🛒 AI Accounts · Subscriptions

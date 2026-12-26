@@ -108,6 +108,7 @@
             { "name": "AI 订阅与资源聚合导航", "url": "https://cheap-ai.uk/", "tag": "导航", "note": "GPT / Claude / Gemini / Grok 一站发现", "star": false },
             { "name": "AI 工具集", "url": "https://ai-bot.cn/", "tag": "导航", "note": "国内收录最全的 AI 工具导航", "star": false },
             { "name": "AIGC 工具导航", "url": "https://www.aigc.cn/", "tag": "导航", "note": "生成式 AI 工具分类检索", "star": false },
+            { "name": "数卡星球", "url": "https://shukaplanet.com/", "tag": "比价", "note": "AI订阅比价，区分带质保直充与裸低价，开放JSON数据，自营单独标注", "star": false },
             { "name": "WayToAGI", "url": "https://www.waytoagi.com/", "tag": "知识库", "note": "飞书知识库起家的 AGI 学习社区", "star": false }
           ]
         },

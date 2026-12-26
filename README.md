@@ -192,6 +192,7 @@ print(resp.choices[0].message.content)
 | [AI 订阅与资源聚合导航](https://cheap-ai.uk/) | GPT / Claude / Gemini / Grok 一站发现 | `导航` |
 | [AI 工具集](https://ai-bot.cn/) | 国内收录最全的 AI 工具导航 | `导航` |
 | [AIGC 工具导航](https://www.aigc.cn/) | 生成式 AI 工具分类检索 | `导航` |
+| [数卡星球](https://shukaplanet.com/) | AI 订阅比价，区分带质保直充与裸低价/成品号，开放 JSON/CSV 数据，自营店单独标注 | `比价` |
 | [WayToAGI](https://www.waytoagi.com/) | 飞书知识库起家的 AGI 学习社区 | `知识库` |
 
 ## 🛒 AI 账号 · 订阅服务
